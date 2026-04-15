@@ -2,8 +2,7 @@
 
 ## Folder Architecture
 
-​```
-chordpad/
+<pre><code>chordpad/
 ├── public/
 │   ├── manifest.json          # PWA manifest
 │   ├── icons/                 # App icons for PWA install
@@ -58,7 +57,7 @@ chordpad/
 ├── tailwind.config.js
 ├── CHANGELOG.md
 └── package.json
-​```
+</code></pre>
 
 ---
 
